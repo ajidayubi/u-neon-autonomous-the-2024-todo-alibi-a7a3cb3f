@@ -25,6 +25,7 @@ def check(line: str) -> None:
     # The details that carry the joke must survive edits: the year,
     # the delegation chain, and the nonexistent intern at the end.
     assert "2024 TODO" in line and "subagent" in line
+    assert "delegated it to another" in line
     assert "confident intern" in line
     assert line.startswith("I delegated") and line.endswith("does not exist.")
 
